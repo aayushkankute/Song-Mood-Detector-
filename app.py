@@ -13,7 +13,7 @@ st.set_page_config(
 
 def set_bg():
     try:
-        with open("song_mood_detector_v1/assets/cover.png", "rb") as f:
+        with open("assets/cover.png", "rb") as f:
             data = base64.b64encode(f.read()).decode()
 
         st.markdown(
@@ -142,7 +142,7 @@ col1, col2, col3 = st.columns([1,2,1])
 
 with col2:
     try:
-        with open("song_mood_detector_v1/assets/me.jpg", "rb") as img:
+        with open("assets/me.jpg", "rb") as img:
             b64 = base64.b64encode(img.read()).decode()
 
         st.markdown(
